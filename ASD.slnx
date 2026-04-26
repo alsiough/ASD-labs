@@ -1,4 +1,11 @@
 <Solution>
   <Project Path="ASD/lab 1-1.csproj" />
   <Project Path="ConsoleApp1/lab 1-2.csproj" />
+  <Project Path="lab 1-3/lab 1-3.csproj" />
+  <Project Path="lab 1-4/lab 1-4.csproj" Id="86670271-eff5-4410-aaa6-6789c4969c28" />
+  <Project Path="lab 1-5/lab 1-5.csproj" Id="5abe2851-f324-4553-9324-e0beefdc7cf4" />
+  <Project Path="lab 1-6/lab 1-6.csproj" Id="f40902cb-e141-4870-81a6-8e056dba23ac" />
+  <Project Path="lab 2-1/lab 2-1.csproj" Id="1dee914a-a3a4-40dc-b9c1-1bbe804409b5" />
+  <Project Path="lab 2-2/lab 2-2.csproj" Id="2a5bbdb7-3bf5-46d8-ba0c-d2e795dbdc47" />
+  <Project Path="lab 2-3/lab 2-3.csproj" Id="e705e920-ee96-46ee-a692-ff2c9b68cc9c" />
 </Solution>
